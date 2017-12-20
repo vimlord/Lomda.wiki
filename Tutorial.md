@@ -9,7 +9,7 @@ Lomda has several flags available that can be specified from the command line. T
 | --- | --- |
 | -v/--verbose | Verbose mode. This is for development of the language, and will display various debug info. |
 | --version | Displays the version and exists. |
-| -werror | Interprets warnings as errors. For instance, a warning is thrown when a program's syntax tree is ambiguous. |
+| --werror | Interprets warnings as errors. For instance, a warning is thrown when a program's syntax tree is ambiguous. |
 
 # Arithmetic
 Performing simple mathematical operations can be done exactly as one would expect.
