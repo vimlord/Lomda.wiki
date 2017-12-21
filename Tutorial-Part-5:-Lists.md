@@ -1,0 +1,36 @@
+For the purpose of storage, Lomda allows for the creation of lists. Creation and access operate very similarly to in Python:
+
+```
+> [1,2,3]
+[1, 2, 3]
+> let x = [1,2,3,4,5]; x[3]
+4
+> [0,1,2,3,4][1:3]
+[1, 2]
+```
+
+To insert into a list, one can use the insert or removal syntax:
+
+```
+> let x = [0,2,3]; insert 1 into x at 1; x
+[0, 1, 2, 3]
+> let x = [0,1,1,2]; remove 2 from x; x
+[0, 1, 2]
+```
+
+Finally, we can iterate over a list using a for loop. We can do this like so:
+```
+source.lom
+==========
+let sum = lambda(x) {
+    let s = 0;
+    for i in x
+        s = s + i;
+    s
+};
+sum([1,2,3])
+
+Output
+======
+6
+```
