@@ -34,3 +34,14 @@ Output
 ======
 6
 ```
+
+Lists can also be utilized as linear algebraic structures such as vectors and matrices. Some examples:
+
+```
+> [1, 2] + [3, 4]
+[4, 6]
+> [[1, 2], [-1, 3]] * [[1], [2]]
+[[5], [5]]
+```
+
+
