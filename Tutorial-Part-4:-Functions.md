@@ -21,8 +21,8 @@ We can also define a lambda with a multiple line body:
 If one does not wish to write out the 'lambda' keyword, we can also use an abbreviated syntax. Consider the following identical lambdas:
 
 ```
-> lambda (x,y) x + y
-> (x,y) -> x+y
+> lambda (x, y) x + y
+> (x, y) -> x + y
 ```
 
 While the second version is clearly smaller, one may wish to use the keyword syntax to make it clear that a lambda is in use. Hence, the keyword syntax will be used throughout the wiki.
