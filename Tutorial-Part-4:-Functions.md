@@ -18,6 +18,15 @@ We can also define a lambda with a multiple line body:
 λx.let y = x + 1; x * y | {}
 ```
 
+If one does not wish to write out the 'lambda' keyword, we can also use an abbreviated syntax. Consider the following identical lambdas:
+
+```
+> lambda (x,y) x + y
+> (x,y) -> x+y
+```
+
+While the second version is clearly smaller, one may wish to use the keyword syntax to make it clear that a lambda is in use. Hence, the keyword syntax will be used throughout the wiki.
+
 Should we wish to define a function, we can make use of a let to do this:
 
 ```
