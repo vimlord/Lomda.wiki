@@ -5,7 +5,7 @@ source.lom
 ==========
 let L = [1, 2, 3];
 let square = lambda (x) x*x;
-map L into square
+map square over L
 
 Output
 ======
