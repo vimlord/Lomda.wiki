@@ -6,8 +6,8 @@ Lomda has several flags available that can be specified from the command line. T
 | Flag | Description |
 | --- | --- |
 | -O/--optimize | Optimization option. When enabled, this will attempt to improve the efficiency of the program. |
-| -v/--verbose | Verbose mode. This is for development of the language, and will display various debug info. |
 | -t | Runs the test cases for the language. Program will terminate following execution of the test cases. |
+| -v/--verbose | Verbose mode. This is for development of the language, and will display various debug info. |
 | --version | Displays the version and exists. |
 | --werror | Interprets warnings as errors. For instance, a warning is thrown when a program's syntax tree is ambiguous. |
 
