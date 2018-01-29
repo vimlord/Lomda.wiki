@@ -1,5 +1,5 @@
 If you are new to Lomda, you should read over this guide (or at the very least skim over it). In this tutorial, I will demonstrate how to use the various features of Lomda. 
-If you have not installed Lomda, see the readme for more information on how to install the interpreter. To use the interpreter, one can either provide a source file to run code from (ex: `./lomda`), or none if one wishes to directly access the interpreter (ex: `./lomdaa source.lom`). Source files should have the `.lom` extension.
+If you have not installed Lomda, see the readme for more information on how to install the interpreter. To use the interpreter, one can either provide a source file to run code from (ex: `./lomda`), or none if one wishes to directly access the interpreter (ex: `./lomda source.lom`). Source files should have the `.lom` extension.
 
 Lomda has several flags available that can be specified from the command line. These are:
 
