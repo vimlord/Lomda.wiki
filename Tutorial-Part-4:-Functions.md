@@ -31,20 +31,23 @@ Should we wish to define a function, we can make use of a let to do this:
 
 ```
 > let f = lambda (x) x; f
-λx.x | {f := λ}
+λx.x | {}
 > let inc = lambda (x) x+1; inc(2)
 3
 ```
 
-Note that in the first of the two programs, the output is different from the first example, notably because of the different environment available to the lambda. This is because the variable declaration expressions set up
-the lambdas to use the scope resulting from the variable declarations. In other words, one can define recursive functions.
+Notice that we can call the lambda by the given name instead of by the raw lambda. This allows us to define repeated values more quickly and pass them around.
+
+It it very useful to have a notion of recursion available. The syntax for defining recursive functions is as follows:
 
 ```
-> let fib = lambda (x) if x < 2 then x else fib(x-1) + fib(x-2); fib(5)
+> let fib(x) = if x < 2 then x else fib(x-1) + fib(x-2); fib(5)
 5
-> let f = lambda (x) x, g = lambda (x) 2*x; f
+> let f(x) = x, g = lambda (x) 2*x; f
 λx.x | {g := λ, f := λ}
 ```
+
+Notice that in this example, there exist a larger number of variables that are visible to the lambdas. Hence, we can define a recursive function such as the Fibonacci function. Furthermore, we could define mutually recursive functions that call one another if we so wish.
 
 If one wishes to do so (for some horrible reason), one can also use the lambda symbol in place of "lambda". This would be for the purpose of brevity or notation, but otherwise serves little purpose. Hence, the following are equivalent:
 
