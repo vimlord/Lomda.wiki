@@ -61,3 +61,16 @@ They can be given any number of initial values (including zero), and can be give
 > let A = {}; A["x"] = 42; A
 {x : 42}
 ```
+
+We can also define tuples in the language, which store exactly two values. We can define a tuple like so:
+
+```
+> let T = (1, 2); T
+(1, 2)
+> (1, 2)[0]
+1
+> (false, true)[1]
+true
+>let T = (1, 2); T[1] = 7; T
+(1, 7)
+```
