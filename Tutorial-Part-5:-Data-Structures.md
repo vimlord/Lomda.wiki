@@ -47,8 +47,12 @@ Lists can also be utilized as linear algebraic structures such as vectors and ma
 Lomda also supports the ability to construct dictionaries. These serve as a mapping from strings to values. We can define dictionaries like so:
 
 ```
->let A = { x : 123, y : "abc" }; A["x"]
+> let D = {x : 1, y : 2}; D
+{x : 1, y : 2}
+> let A = {x : 123, y : "abc"}; A["x"]
 123
+> let X = {t : true, f : false}; X.t
+true
 ```
 
 They can be given any number of initial values (including zero), and can be given new values dynamically:
