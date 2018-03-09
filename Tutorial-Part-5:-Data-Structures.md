@@ -67,10 +67,8 @@ We can also define tuples in the language, which store exactly two values. We ca
 ```
 > let T = (1, 2); T
 (1, 2)
-> (1, 2)[0]
+> left of (1, 2)
 1
-> (false, true)[1]
+> right of (false, true)
 true
->let T = (1, 2); T[1] = 7; T
-(1, 7)
 ```
