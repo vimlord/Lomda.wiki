@@ -9,7 +9,7 @@ map square over L
 
 Output
 ======
-[1, 4, 9
+[1, 4, 9]
 ```
 
 Here, we can see the use of a map to convert a list of integers into the squares of the original list.
